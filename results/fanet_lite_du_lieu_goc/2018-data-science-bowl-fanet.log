@@ -1,0 +1,172 @@
+[{"stream_name":"stderr","time":7.862194092,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.862246846,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.862252761,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.862272305,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.505301735,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.505371069,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.505380519,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.505384684,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.048490128,"data":"Dữ liệu: /kaggle/input/dsb2018-preprocessing/data\n"}
+,{"stream_name":"stdout","time":13.048529455,"data":"Tiền xử lý đã chọn ở Phần 1: invert → stretch → clahe\n"}
+,{"stream_name":"stdout","time":13.048534817,"data":"2 GPU:\n"}
+,{"stream_name":"stdout","time":13.048556266,"data":"  GPU 0: Tesla T4 (UUID: GPU-99f0f7bc-7f5f-098d-a303-a1aef8a1cd5d)\n"}
+,{"stream_name":"stdout","time":13.048561076,"data":"  GPU 1: Tesla T4 (UUID: GPU-449301e3-710d-b4d5-8e91-a4e94abf5799)\n"}
+,{"stream_name":"stdout","time":14.294177085,"data":"Writing /tmp/fanet_code/fanet_lite_model.py\n"}
+,{"stream_name":"stdout","time":14.322972015,"data":"Writing /tmp/fanet_code/train_ddp.py\n"}
+,{"stream_name":"stdout","time":15.527685693,"data":"===== lite_raw: FANet-Lite · dữ liệu raw =====\n"}
+,{"stream_name":"stdout","time":57.054185195,"data":"[lite_raw] 2 tiến trình · mỗi GPU: 5360 ảnh train, 101 ảnh validation · nạp dữ liệu 31s\n"}
+,{"stream_name":"stdout","time":64.353370867,"data":"[lite_raw] FANet-Lite: 0.89M tham số · 2.78 GMac/ảnh · batch 8/GPU × 2 GPU = 16\n"}
+,{"stream_name":"stdout","time":297.700489418,"data":"[lite_raw] Epoch 01 |  3.89 phút (   49 ảnh/s) | lr 1e-04 | train loss 0.5428 | val loss 0.4514 | val Dice từng ảnh 0.7863 · gộp 0.8029 | lưu checkpoint + cập nhật mask\n"}
+,{"stream_name":"stdout","time":432.686650262,"data":"[lite_raw] Epoch 02 |  2.25 phút (   80 ảnh/s) | lr 1e-04 | train loss 0.4107 | val loss 0.3423 | val Dice từng ảnh 0.8437 · gộp 0.8635 | lưu checkpoint + cập nhật mask\n"}
+,{"stream_name":"stdout","time":567.174199145,"data":"[lite_raw] Epoch 03 |  2.24 phút (   80 ảnh/s) | lr 1e-04 | train loss 0.3067 | val loss 0.2522 | val Dice từng ảnh 0.8714 · gộp 0.8868 | lưu checkpoint + cập nhật mask\n"}
+,{"stream_name":"stdout","time":701.743026944,"data":"[lite_raw] Epoch 04 |  2.24 phút (   80 ảnh/s) | lr 1e-04 | train loss 0.2293 | val loss 0.1902 | val Dice từng ảnh 0.8841 · gộp 0.8962 | lưu checkpoint + cập nhật mask\n"}
+,{"stream_name":"stdout","time":836.464531868,"data":"[lite_raw] Epoch 05 |  2.24 phút (   80 ảnh/s) | lr 1e-04 | train loss 0.1768 | val loss 0.1543 | val Dice từng ảnh 0.8892 · gộp 0.8982 | lưu checkpoint + cập nhật mask\n"}
+,{"stream_name":"stdout","time":971.245236198,"data":"[lite_raw] Epoch 06 |  2.25 phút (   80 ảnh/s) | lr 1e-04 | train loss 0.1437 | val loss 0.1321 | val Dice từng ảnh 0.8899 · gộp 0.8980 | lưu checkpoint + cập nhật mask\n"}
+,{"stream_name":"stdout","time":1106.079040172,"data":"[lite_raw] Epoch 07 |  2.25 phút (   80 ảnh/s) | lr 1e-04 | train loss 0.1223 | val loss 0.1211 | val Dice từng ảnh 0.8898 · gộp 0.8985 | lưu checkpoint + cập nhật mask\n"}
+,{"stream_name":"stdout","time":1240.972847736,"data":"[lite_raw] Epoch 08 |  2.25 phút (   80 ảnh/s) | lr 1e-04 | train loss 0.1084 | val loss 0.1144 | val Dice từng ảnh 0.8913 · gộp 0.8989 | lưu checkpoint + cập nhật mask\n"}
+,{"stream_name":"stdout","time":1376.029772499,"data":"[lite_raw] Epoch 09 |  2.25 phút (   80 ảnh/s) | lr 1e-04 | train loss 0.0984 | val loss 0.1128 | val Dice từng ảnh 0.8893 · gộp 0.8977 | lưu checkpoint + cập nhật mask\n"}
+,{"stream_name":"stdout","time":1510.56829267,"data":"[lite_raw] Epoch 10 |  2.24 phút (   80 ảnh/s) | lr 1e-04 | train loss 0.0910 | val loss 0.1100 | val Dice từng ảnh 0.8899 · gộp 0.8979 | lưu checkpoint + cập nhật mask\n"}
+,{"stream_name":"stdout","time":1644.603871631,"data":"[lite_raw] Epoch 11 |  2.23 phút (   80 ảnh/s) | lr 1e-04 | train loss 0.0855 | val loss 0.1103 | val Dice từng ảnh 0.8908 · gộp 0.8968 | không cải thiện 1/6\n"}
+,{"stream_name":"stdout","time":1778.51035386,"data":"[lite_raw] Epoch 12 |  2.23 phút (   81 ảnh/s) | lr 1e-04 | train loss 0.0810 | val loss 0.1100 | val Dice từng ảnh 0.8932 · gộp 0.8984 | không cải thiện 2/6\n"}
+,{"stream_name":"stdout","time":1912.923560502,"data":"[lite_raw] Epoch 13 |  2.24 phút (   80 ảnh/s) | lr 1e-04 | train loss 0.0780 | val loss 0.1102 | val Dice từng ảnh 0.8934 · gộp 0.8988 | không cải thiện 3/6\n"}
+,{"stream_name":"stdout","time":2047.018892071,"data":"[lite_raw] Epoch 14 |  2.23 phút (   80 ảnh/s) | lr 1e-04 | train loss 0.0757 | val loss 0.1092 | val Dice từng ảnh 0.8950 · gộp 0.8996 | lưu checkpoint + cập nhật mask\n"}
+,{"stream_name":"stdout","time":2180.850458428,"data":"[lite_raw] Epoch 15 |  2.23 phút (   81 ảnh/s) | lr 1e-04 | train loss 0.0728 | val loss 0.1115 | val Dice từng ảnh 0.8943 · gộp 0.8992 | không cải thiện 1/6\n"}
+,{"stream_name":"stdout","time":2314.85256411,"data":"[lite_raw] Epoch 16 |  2.23 phút (   80 ảnh/s) | lr 1e-04 | train loss 0.0706 | val loss 0.1097 | val Dice từng ảnh 0.8960 · gộp 0.9001 | không cải thiện 2/6\n"}
+,{"stream_name":"stdout","time":2449.003449892,"data":"[lite_raw] Epoch 17 |  2.24 phút (   80 ảnh/s) | lr 1e-04 | train loss 0.0692 | val loss 0.1182 | val Dice từng ảnh 0.8868 · gộp 0.8952 | không cải thiện 3/6\n"}
+,{"stream_name":"stdout","time":2583.182144954,"data":"[lite_raw] Epoch 18 |  2.24 phút (   80 ảnh/s) | lr 1e-04 | train loss 0.0678 | val loss 0.1130 | val Dice từng ảnh 0.8924 · gộp 0.8981 | không cải thiện 4/6\n"}
+,{"stream_name":"stdout","time":2717.673711677,"data":"[lite_raw] Epoch 19 |  2.24 phút (   80 ảnh/s) | lr 1e-05 | train loss 0.0657 | val loss 0.1111 | val Dice từng ảnh 0.8946 · gộp 0.8999 | không cải thiện 5/6\n"}
+,{"stream_name":"stdout","time":2852.270445777,"data":"[lite_raw] Epoch 20 |  2.24 phút (   80 ảnh/s) | lr 1e-05 | train loss 0.0643 | val loss 0.1116 | val Dice từng ảnh 0.8945 · gộp 0.8998 | không cải thiện 6/6\n"}
+,{"stream_name":"stdout","time":2852.271285244,"data":"[lite_raw] dừng sớm: val loss không giảm 6 epoch liên tiếp · epoch tốt nhất 14 · tổng thời gian train 46.5 phút\n"}
+,{"stream_name":"stdout","time":2852.271998758,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stdout","time":2861.074251235,"data":"[lite_raw] test vòng  1: Dice từng ảnh 0.8964 · gộp 0.8947\n"}
+,{"stream_name":"stdout","time":2862.049481061,"data":"[lite_raw] test vòng  2: Dice từng ảnh 0.8979 · gộp 0.8970\n"}
+,{"stream_name":"stdout","time":2863.030721157,"data":"[lite_raw] test vòng  3: Dice từng ảnh 0.8977 · gộp 0.8970\n"}
+,{"stream_name":"stdout","time":2864.018775641,"data":"[lite_raw] test vòng  4: Dice từng ảnh 0.8978 · gộp 0.8971\n"}
+,{"stream_name":"stdout","time":2865.006213386,"data":"[lite_raw] test vòng  5: Dice từng ảnh 0.8979 · gộp 0.8971\n"}
+,{"stream_name":"stdout","time":2865.996975642,"data":"[lite_raw] test vòng  6: Dice từng ảnh 0.8979 · gộp 0.8972\n"}
+,{"stream_name":"stdout","time":2866.981909376,"data":"[lite_raw] test vòng  7: Dice từng ảnh 0.8978 · gộp 0.8972\n"}
+,{"stream_name":"stdout","time":2867.974611975,"data":"[lite_raw] test vòng  8: Dice từng ảnh 0.8979 · gộp 0.8973\n"}
+,{"stream_name":"stdout","time":2868.96653645,"data":"[lite_raw] test vòng  9: Dice từng ảnh 0.8980 · gộp 0.8973\n"}
+,{"stream_name":"stdout","time":2869.97931675,"data":"[lite_raw] test vòng 10: Dice từng ảnh 0.8979 · gộp 0.8973\n"}
+,{"stream_name":"stdout","time":2870.44095411,"data":"[lite_raw] xong · lưu lite_raw.json và lite_raw_preds.npz\n"}
+,{"stream_name":"stdout","time":2871.874743968,"data":"===== lite_raw: xong sau 47.6 phút =====\n"}
+,{"stream_name":"stdout","time":2871.875982905,"data":"Tổng thời gian train: 48 phút\n"}
+,{"stream_name":"stdout","time":2872.095773885,"data":"Đã có kết quả: ['lite_raw']\n"}
+,{"stream_name":"stdout","time":2873.747993665,"data":"FANet-Lite (dữ liệu gốc): 2.24 phút/epoch với 2 GPU, so với 4.42 phút/epoch trên 1 GPU ở Version 11 → nhanh gấp 1.97 lần\n"}
+,{"stream_name":"stdout","time":2887.218950752,"data":"Chấm lại bằng nhãn test đã sửa (1 / 134 ảnh test có nhãn khác nhãn gốc) — chỉ để tham khảo:\n"}
+,{"stream_name":"stdout","time":2890.39695422,"data":"tiền xử lý (đo bằng Otsu): Otsu (sau tiền xử lý) − Otsu (ảnh gốc) = +0.1266 Dice · tốt hơn ở 98 ảnh, kém hơn ở 31 ảnh · Wilcoxon p = 9.93e-10 (có ý nghĩa)\n"}
+,{"stream_name":"stdout","time":2890.396994679,"data":"      Huỳnh quang (nền tối)        +0.0141\n"}
+,{"stream_name":"stdout","time":2890.397001961,"data":"      Brightfield xám (nền sáng)   +0.1501\n"}
+,{"stream_name":"stdout","time":2890.39700736,"data":"      Nhuộm màu (nền sáng)         +0.8130\n"}
+,{"stream_name":"stdout","time":2890.397012213,"data":"      Ảnh màu nền tối              +0.1628\n"}
+,{"stream_name":"stdout","time":2897.949397053,"data":"{\n"}
+,{"stream_name":"stdout","time":2897.949427881,"data":" \"lite_raw\": {\n"}
+,{"stream_name":"stdout","time":2897.949433321,"data":"  \"label\": \"FANet-Lite (dữ liệu gốc)\",\n"}
+,{"stream_name":"stdout","time":2897.949438546,"data":"  \"Dice\": 0.8979071989319828,\n"}
+,{"stream_name":"stdout","time":2897.949442661,"data":"  \"IoU\": 0.8263225738250167,\n"}
+,{"stream_name":"stdout","time":2897.949446848,"data":"  \"Precision\": 0.8897304768340101,\n"}
+,{"stream_name":"stdout","time":2897.949451034,"data":"  \"Recall\": 0.9201490862416644,\n"}
+,{"stream_name":"stdout","time":2897.949455336,"data":"  \"Specificity\": 0.9799286867840962,\n"}
+,{"stream_name":"stdout","time":2897.949460939,"data":"  \"Accuracy\": 0.9741731330529967,\n"}
+,{"stream_name":"stdout","time":2897.9494661,"data":"  \"F2\": 0.9085020592393962,\n"}
+,{"stream_name":"stdout","time":2897.949470369,"data":"  \"HD95\": 4.480966675637373,\n"}
+,{"stream_name":"stdout","time":2897.949474845,"data":"  \"mAP@0.5:0.95\": 0.4768185944909422,\n"}
+,{"stream_name":"stdout","time":2897.949479133,"data":"  \"F1 đối tượng@0.5\": 0.7558940928764308,\n"}
+,{"stream_name":"stdout","time":2897.949483955,"data":"  \"Dice (gộp)\": 0.8972873000209676,\n"}
+,{"stream_name":"stdout","time":2897.949488251,"data":"  \"IoU (gộp)\": 0.8137090468242808,\n"}
+,{"stream_name":"stdout","time":2897.949492666,"data":"  \"Precision (gộp)\": 0.8766816956996907,\n"}
+,{"stream_name":"stdout","time":2897.94950722,"data":"  \"Recall (gộp)\": 0.9188848510482,\n"}
+,{"stream_name":"stdout","time":2897.949511255,"data":"  \"Specificity (gộp)\": 0.9819107466681551,\n"}
+,{"stream_name":"stdout","time":2897.949515255,"data":"  \"Accuracy (gộp)\": 0.9741731330529967,\n"}
+,{"stream_name":"stdout","time":2897.949518667,"data":"  \"F2 (gộp)\": 0.9101222565585272,\n"}
+,{"stream_name":"stdout","time":2897.949522048,"data":"  \"AUC-ROC\": 0.9908518245769544,\n"}
+,{"stream_name":"stdout","time":2897.949525512,"data":"  \"AP (PR-AUC)\": 0.9493830108798168,\n"}
+,{"stream_name":"stdout","time":2897.949528868,"data":"  \"ms/ảnh\": 7.376587212975346,\n"}
+,{"stream_name":"stdout","time":2897.94953239,"data":"  \"dice_first\": 0.8964034555610005,\n"}
+,{"stream_name":"stdout","time":2897.949535868,"data":"  \"tham số (M)\": 0.891141,\n"}
+,{"stream_name":"stdout","time":2897.949539423,"data":"  \"GMac/ảnh\": 2.78176896,\n"}
+,{"stream_name":"stdout","time":2897.94954326,"data":"  \"GPU\": 2.0,\n"}
+,{"stream_name":"stdout","time":2897.949546839,"data":"  \"epoch đã chạy\": 20.0,\n"}
+,{"stream_name":"stdout","time":2897.949550481,"data":"  \"epoch tốt nhất\": 14.0,\n"}
+,{"stream_name":"stdout","time":2897.949553852,"data":"  \"lý do dừng\": \"dừng sớm: val loss không giảm 6 epoch liên tiếp\",\n"}
+,{"stream_name":"stdout","time":2897.94955764,"data":"  \"phút/epoch\": 2.241518137852351,\n"}
+,{"stream_name":"stdout","time":2897.949561066,"data":"  \"ảnh/s\": 80.15436369905962,\n"}
+,{"stream_name":"stdout","time":2897.949564568,"data":"  \"tổng phút train\": 46.465113107363386\n"}
+,{"stream_name":"stdout","time":2897.949569123,"data":" },\n"}
+,{"stream_name":"stdout","time":2897.949572513,"data":" \"otsu_raw\": {\n"}
+,{"stream_name":"stdout","time":2897.949575944,"data":"  \"label\": \"Otsu (ảnh gốc)\",\n"}
+,{"stream_name":"stdout","time":2897.949579918,"data":"  \"Dice\": 0.7389475230654646,\n"}
+,{"stream_name":"stdout","time":2897.949583996,"data":"  \"IoU\": 0.6705355362067354,\n"}
+,{"stream_name":"stdout","time":2897.949587373,"data":"  \"Precision\": 0.7608853862957827,\n"}
+,{"stream_name":"stdout","time":2897.949591174,"data":"  \"Recall\": 0.7435436972385373,\n"}
+,{"stream_name":"stdout","time":2897.949595172,"data":"  \"Specificity\": 0.8348155115633541,\n"}
+,{"stream_name":"stdout","time":2897.949598501,"data":"  \"Accuracy\": 0.8237911622915695,\n"}
+,{"stream_name":"stdout","time":2897.949601944,"data":"  \"F2\": 0.7341028121620247,\n"}
+,{"stream_name":"stdout","time":2897.949605431,"data":"  \"HD95\": 8.693800144231142,\n"}
+,{"stream_name":"stdout","time":2897.949609057,"data":"  \"mAP@0.5:0.95\": 0.36820865629398913,\n"}
+,{"stream_name":"stdout","time":2897.949613055,"data":"  \"F1 đối tượng@0.5\": 0.6287765479811873,\n"}
+,{"stream_name":"stdout","time":2897.949616825,"data":"  \"Dice (gộp)\": 0.4797276919885458,\n"}
+,{"stream_name":"stdout","time":2897.949620392,"data":"  \"IoU (gộp)\": 0.3155537922124221,\n"}
+,{"stream_name":"stdout","time":2897.949624616,"data":"  \"Precision (gộp)\": 0.3762486518699783,\n"}
+,{"stream_name":"stdout","time":2897.949628163,"data":"  \"Recall (gộp)\": 0.6617192297061404,\n"}
+,{"stream_name":"stdout","time":2897.949631706,"data":"  \"Specificity (gộp)\": 0.8464731836301824,\n"}
+,{"stream_name":"stdout","time":2897.949635275,"data":"  \"Accuracy (gộp)\": 0.8237911622915695,\n"}
+,{"stream_name":"stdout","time":2897.949638936,"data":"  \"F2 (gộp)\": 0.574535879682013,\n"}
+,{"stream_name":"stdout","time":2897.949643035,"data":"  \"ms/ảnh\": NaN,\n"}
+,{"stream_name":"stdout","time":2897.949652799,"data":"  \"dice_first\": 0.7389475230654646\n"}
+,{"stream_name":"stdout","time":2897.949656493,"data":" },\n"}
+,{"stream_name":"stdout","time":2897.949660021,"data":" \"otsu_prep\": {\n"}
+,{"stream_name":"stdout","time":2897.949663319,"data":"  \"label\": \"Otsu (sau tiền xử lý)\",\n"}
+,{"stream_name":"stdout","time":2897.949666968,"data":"  \"Dice\": 0.8655350340845869,\n"}
+,{"stream_name":"stdout","time":2897.949670346,"data":"  \"IoU\": 0.7880332095048813,\n"}
+,{"stream_name":"stdout","time":2897.949673626,"data":"  \"Precision\": 0.8500739730527568,\n"}
+,{"stream_name":"stdout","time":2897.949679395,"data":"  \"Recall\": 0.924614951478864,\n"}
+,{"stream_name":"stdout","time":2897.949683711,"data":"  \"Specificity\": 0.9683750787847079,\n"}
+,{"stream_name":"stdout","time":2897.949687755,"data":"  \"Accuracy\": 0.9605304091723997,\n"}
+,{"stream_name":"stdout","time":2897.949691723,"data":"  \"F2\": 0.885005093400662,\n"}
+,{"stream_name":"stdout","time":2897.949695821,"data":"  \"HD95\": 4.536597307938249,\n"}
+,{"stream_name":"stdout","time":2897.949699435,"data":"  \"mAP@0.5:0.95\": 0.39496598100065705,\n"}
+,{"stream_name":"stdout","time":2897.949702684,"data":"  \"F1 đối tượng@0.5\": 0.6946792368473534,\n"}
+,{"stream_name":"stdout","time":2897.949706278,"data":"  \"Dice (gộp)\": 0.8484832589114959,\n"}
+,{"stream_name":"stdout","time":2897.949709791,"data":"  \"IoU (gộp)\": 0.7368397076966878,\n"}
+,{"stream_name":"stdout","time":2897.949713299,"data":"  \"Precision (gộp)\": 0.8024052894540806,\n"}
+,{"stream_name":"stdout","time":2897.949717316,"data":"  \"Recall (gộp)\": 0.9001756738958238,\n"}
+,{"stream_name":"stdout","time":2897.949721571,"data":"  \"Specificity (gộp)\": 0.9689770746226808,\n"}
+,{"stream_name":"stdout","time":2897.949725669,"data":"  \"Accuracy (gộp)\": 0.9605304091723997,\n"}
+,{"stream_name":"stdout","time":2897.949729245,"data":"  \"F2 (gộp)\": 0.878760863065568,\n"}
+,{"stream_name":"stdout","time":2897.949732741,"data":"  \"ms/ảnh\": NaN,\n"}
+,{"stream_name":"stdout","time":2897.949736365,"data":"  \"dice_first\": 0.8655350340845869\n"}
+,{"stream_name":"stdout","time":2897.949739864,"data":" }\n"}
+,{"stream_name":"stdout","time":2897.949743062,"data":"}\n"}
+,{"stream_name":"stdout","time":2898.099837217,"data":"1. ĐỘ CHÍNH XÁC. FANet-Lite (dữ liệu gốc) đạt Dice 0.8979 · IoU 0.8263 · Precision 0.8897 · Recall 0.9201 (vòng 10); vòng 1: Dice 0.8964.\n"}
+,{"stream_name":"stdout","time":2898.099887334,"data":"   So với FANet gốc Version 11 (Dice 0.8863): +0.0116 · so với FANet-Lite Version 11 (0.8871): +0.0108 · so với paper (0.9176): -0.0197.\n"}
+,{"stream_name":"stdout","time":2898.099892883,"data":"   Precision tăng 0.0486 và Recall giảm 0.0295 so với FANet gốc Version 11 → model báo nhầm ít hơn, bỏ sót nhiều hơn.\n"}
+,{"stream_name":"stdout","time":2898.099897053,"data":"2. VÒNG PHẢN HỒI. Dice cao nhất ở vòng 9 (0.8980); vòng 1 → vòng 10: +0.0015. Lặp nhiều vòng giúp tinh chỉnh mask.\n"}
+,{"stream_name":"stdout","time":2898.099901091,"data":"3. THEO LOẠI ẢNH (Dice model / Otsu sau tiền xử lý / Otsu ảnh gốc):\n"}
+,{"stream_name":"stdout","time":2898.099904608,"data":"   - Huỳnh quang (nền tối)        0.918 / 0.895 / 0.881  (111 ảnh)\n"}
+,{"stream_name":"stdout","time":2898.099908021,"data":"   - Brightfield xám (nền sáng)   0.514 / 0.151 / 0.000  (4 ảnh)\n"}
+,{"stream_name":"stdout","time":2898.099911484,"data":"   - Nhuộm màu (nền sáng)         0.877 / 0.873 / 0.060  (18 ảnh)\n"}
+,{"stream_name":"stdout","time":2898.099914984,"data":"   - Ảnh màu nền tối              0.616 / 0.311 / 0.149  (1 ảnh)\n"}
+,{"stream_name":"stdout","time":2898.099929554,"data":"   Loại ảnh khó nhất với model: Brightfield xám (nền sáng).\n"}
+,{"stream_name":"stdout","time":2898.09993559,"data":"4. CHI PHÍ. 0.89M tham số (8.7 lần ít hơn FANet) · 2.78 GMac/ảnh · 2.24 phút/epoch trên 2 GPU · 20 epoch (dừng sớm: val loss không giảm 6 epoch liên tiếp, tốt nhất ở epoch 14) · tổng 46 phút · dự đoán 7.4 ms/ảnh cho mỗi vòng.\n"}
+,{"stream_name":"stdout","time":2898.099940637,"data":"5. THEO TỪNG NHÂN (chỉ số cuộc thi). mAP@0.5:0.95 = 0.4768; mức trần của phân đoạn semantic = 0.6707 → đạt 71% mức trần. Phần còn thiếu chủ yếu do các nhân dính nhau thành 1 vùng.\n"}
+,{"stream_name":"stdout","time":2898.099945129,"data":"6. NHÃN TEST. Chấm bằng nhãn đã sửa: Precision 0.8897 → 0.8897 (+0.0000), Dice 0.8979 → 0.8980.\n"}
+,{"stream_name":"stderr","time":2901.232159541,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2901.232187721,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2901.404966662,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2901.40498895,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2902.201443348,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2902.343911823,"data":"[NbConvertApp] Writing 3817735 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2904.763938946,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2905.59545914,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":2905.595493891,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":2905.595888524,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":2905.596123219,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":2905.596421425,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":2905.596669225,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":2905.596872868,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":2905.59710132,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":2905.597309785,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":2905.597537155,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":2905.598598468,"data":"[NbConvertApp] Writing 659304 bytes to __results__.html\n"}
+]

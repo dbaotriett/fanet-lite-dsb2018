@@ -1,0 +1,13 @@
+1. ĐỘ CHÍNH XÁC. FANet-Lite (dữ liệu gốc) đạt Dice 0.8979 · IoU 0.8263 · Precision 0.8897 · Recall 0.9201 (vòng 10); vòng 1: Dice 0.8964.
+   So với FANet gốc Version 11 (Dice 0.8863): +0.0116 · so với FANet-Lite Version 11 (0.8871): +0.0108 · so với paper (0.9176): -0.0197.
+   Precision tăng 0.0486 và Recall giảm 0.0295 so với FANet gốc Version 11 → model báo nhầm ít hơn, bỏ sót nhiều hơn.
+2. VÒNG PHẢN HỒI. Dice cao nhất ở vòng 9 (0.8980); vòng 1 → vòng 10: +0.0015. Lặp nhiều vòng giúp tinh chỉnh mask.
+3. THEO LOẠI ẢNH (Dice model / Otsu sau tiền xử lý / Otsu ảnh gốc):
+   - Huỳnh quang (nền tối)        0.918 / 0.895 / 0.881  (111 ảnh)
+   - Brightfield xám (nền sáng)   0.514 / 0.151 / 0.000  (4 ảnh)
+   - Nhuộm màu (nền sáng)         0.877 / 0.873 / 0.060  (18 ảnh)
+   - Ảnh màu nền tối              0.616 / 0.311 / 0.149  (1 ảnh)
+   Loại ảnh khó nhất với model: Brightfield xám (nền sáng).
+4. CHI PHÍ. 0.89M tham số (8.7 lần ít hơn FANet) · 2.78 GMac/ảnh · 2.24 phút/epoch trên 2 GPU · 20 epoch (dừng sớm: val loss không giảm 6 epoch liên tiếp, tốt nhất ở epoch 14) · tổng 46 phút · dự đoán 7.4 ms/ảnh cho mỗi vòng.
+5. THEO TỪNG NHÂN (chỉ số cuộc thi). mAP@0.5:0.95 = 0.4768; mức trần của phân đoạn semantic = 0.6707 → đạt 71% mức trần. Phần còn thiếu chủ yếu do các nhân dính nhau thành 1 vùng.
+6. NHÃN TEST. Chấm bằng nhãn đã sửa: Precision 0.8897 → 0.8897 (+0.0000), Dice 0.8979 → 0.8980.
