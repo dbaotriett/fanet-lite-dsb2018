@@ -3,15 +3,15 @@ import numpy as np, torch
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(GOC, "src"))
 from fanet_lite_model import FANetLite, Runner
-D = os.path.join(GOC, "results", "tien_xu_ly", "data")
-R = os.path.join(GOC, "results", "fanet_lite_tien_xu_ly", "runs")
+D = os.path.join(GOC, "data")
+R = os.path.join(GOC, "checkpoints")
 torch.set_num_threads(8)
 X = torch.from_numpy(np.load(f"{D}/test_prep.npy")).float().div(255).unsqueeze(1).expand(-1, 3, -1, -1).contiguous()
 G = torch.from_numpy(np.load(f"{D}/test_gt.npy") > 127)
 O_prep = torch.from_numpy(np.unpackbits(np.load(f"{D}/test_otsu_prep.npy"), axis=-1)).bool()
 O_raw = torch.from_numpy(np.unpackbits(np.load(f"{D}/test_otsu_raw.npy"), axis=-1)).bool() if __import__("os").path.exists(f"{D}/test_otsu_raw.npy") else None
 types = np.array(json.load(open(f"{D}/meta.json", encoding="utf-8"))["splits"]["test"]["types"])
-net = FANetLite(); net.load_state_dict(torch.load(f"{R}/lite_prep.pth", map_location="cpu")); net.eval()
+net = FANetLite(); net.load_state_dict(torch.load(f"{R}/fanet_lite_prep.pth", map_location="cpu")); net.eval()
 run = Runner(net, False)
 
 def dice(p, g):
@@ -39,4 +39,4 @@ for name, m0 in starts.items():
     res[name] = ds
     print(f"{name:<36} Dice của gợi ý {ds[0]:.4f} | vòng 1..5: " + " ".join(f"{v:.4f}" for v in ds[1:]))
     print("      theo loại (vòng 1): " + " · ".join(f"{t.split(' (')[0]} {d1[types == t].mean():.3f}" for t in sorted(set(types))))
-json.dump(res, open(os.path.join(GOC, "results", "fanet_lite_tien_xu_ly", "feedback_ablation.json"), "w", encoding="utf-8"), ensure_ascii=False)
+json.dump(res, open(os.path.join(GOC, "results", "fanet_lite_prep", "feedback_ablation.json"), "w", encoding="utf-8"), ensure_ascii=False)

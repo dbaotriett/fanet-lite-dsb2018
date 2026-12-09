@@ -50,25 +50,40 @@ Vòng phản hồi giúp mô hình ít phụ thuộc vào mask gợi ý ban đ�
 
 Ví dụ dự đoán trên ảnh kiểm tra:
 
-![Ví dụ dự đoán](results/fanet_lite_tien_xu_ly/figs/07_qualitative.png)
+![Ví dụ dự đoán](results/fanet_lite_prep/figs/07_qualitative.png)
 
 ## Cấu trúc thư mục
 
 ```
-notebooks/01_tien_xu_ly.ipynb              Phân tích dữ liệu, sửa nhãn, tiền xử lý, tăng cường ×32
-notebooks/02_huan_luyen_fanet_lite.ipynb   Huấn luyện trên 2 GPU (DDP) và đánh giá
-notebooks/03_doi_chung_du_lieu_goc.ipynb   Huấn luyện cùng cấu hình trên dữ liệu gốc
-src/fanet_lite_model.py                    Định nghĩa FANet-Lite
-src/train_ddp.py                           Script huấn luyện (notebook 02 gọi qua torchrun)
-src/feedback_ablation.py                   Thí nghiệm khởi tạo mask gợi ý
-demo.py                                    Chạy mô hình trên CPU cho một ảnh
-results/                                   Checkpoint, chỉ số, hình và dữ liệu kiểm tra đã xử lý
+fanet-lite-dsb2018/
+├── README.md
+├── requirements.txt
+├── demo.py                              Chạy mô hình trên CPU cho một ảnh
+├── notebooks/
+│   ├── 01_tien_xu_ly.ipynb              Phân tích dữ liệu, sửa nhãn, tiền xử lý, tăng cường ×32
+│   ├── 02_huan_luyen_fanet_lite.ipynb   Huấn luyện trên 2 GPU (DDP) và đánh giá
+│   └── 03_doi_chung_du_lieu_goc.ipynb   Huấn luyện cùng cấu hình trên dữ liệu gốc
+├── src/
+│   ├── fanet_lite_model.py              Định nghĩa FANet-Lite
+│   ├── train_ddp.py                     Script huấn luyện (notebook 02 gọi qua torchrun)
+│   └── feedback_ablation.py             Thí nghiệm khởi tạo mask gợi ý
+├── checkpoints/
+│   ├── fanet_lite_prep.pth              Mô hình chính (huấn luyện trên dữ liệu đã tiền xử lý)
+│   └── fanet_lite_raw.pth               Mô hình đối chứng (huấn luyện trên dữ liệu gốc)
+├── data/                                134 ảnh kiểm tra: ảnh gốc, ảnh đã xử lý, nhãn, mask Otsu
+├── results/
+│   ├── preprocessing/                   Thống kê dữ liệu và hình các bước tiền xử lý
+│   ├── fanet_lite_prep/                 Chỉ số, lịch sử huấn luyện và hình của mô hình chính
+│   └── fanet_lite_raw/                  Chỉ số, lịch sử huấn luyện và hình của mô hình đối chứng
+├── docs/                                Hình dùng trong README
+└── report/
+    └── bao_cao.pdf                      Báo cáo đồ án
 ```
 
 ## Chạy thử
 
 ```bash
-pip install torch numpy opencv-python matplotlib
+pip install -r requirements.txt
 python demo.py --index 5            # ảnh kiểm tra số 5 (0–133)
 python demo.py --type brightfield   # huynhquang | nhuom | brightfield | daydac
 python demo.py --image anh.png      # ảnh bất kỳ
