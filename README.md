@@ -2,16 +2,16 @@
 
 Đồ án môn Thị giác máy tính (MAT3562), Trường Đại học Khoa học Tự nhiên – ĐHQG Hà Nội.
 Nhóm 23. Sinh viên: Đinh Bảo Triết (23000164). Giảng viên hướng dẫn: Hà Mạnh Toàn.
-Báo cáo đầy đủ: [`report/bao_cao.pdf`](report/bao_cao.pdf).
+Báo cáo đầy đủ: [`report/report.pdf`](report/report.pdf).
 
 Đồ án gồm hai phần:
 
 - **Tiền xử lý** đưa mọi loại ảnh hiển vi về dạng nhân sáng trên nền tối. Các bước: đảo cực, thu nhỏ về 256×256, chuyển xám, kéo giãn tương phản, CLAHE. Sau đó Otsu tạo mask gợi ý cho mạng.
-- **FANet-Lite** là bản rút gọn của FANet ([Tomar et al., 2022](https://github.com/nikhilroxtomar/FANet)):
+- **FANet-Lite** là bản rút gọn của FANet (Tomar et al., IEEE TNNLS 2023, [bài báo](https://doi.org/10.1109/TNNLS.2022.3159394), [mã nguồn](https://github.com/nikhilroxtomar/FANet)):
   - Thay đổi so với FANet: tích chập tách lớp, phóng to bằng bilinear, khối SE với r = 16 và mask mềm.
   - Kích thước: 0.89 triệu tham số, 2.78 GMac (FANet: 7.72 triệu tham số, 20.27 GMac).
 
-![Kiến trúc FANet-Lite](docs/kien_truc.png)
+![Kiến trúc FANet-Lite](docs/architecture.png)
 
 ## Kết quả
 
@@ -37,7 +37,7 @@ Dice theo loại ảnh (số ảnh trong ngoặc):
 - Mức tăng tập trung ở ảnh brightfield. Ảnh huỳnh quang vốn đã có nhân sáng trên nền tối nên gần như không đổi.
 - Mô hình có tiền xử lý hội tụ nhanh hơn: Dice validation sau epoch 1 là 0.838, so với 0.786 khi dùng dữ liệu gốc.
 
-![Đối chứng tiền xử lý](docs/doi_chung_tien_xu_ly.png)
+![Đối chứng tiền xử lý](docs/preprocessing_ablation.png)
 
 Vòng phản hồi giúp mô hình ít phụ thuộc vào mask gợi ý ban đầu: sau 5 vòng, Dice đạt 0.88–0.91 với mọi cách khởi tạo.
 
@@ -60,9 +60,9 @@ fanet-lite-dsb2018/
 ├── requirements.txt
 ├── demo.py                              Chạy mô hình trên CPU cho một ảnh
 ├── notebooks/
-│   ├── 01_tien_xu_ly.ipynb              Phân tích dữ liệu, sửa nhãn, tiền xử lý, tăng cường ×32
-│   ├── 02_huan_luyen_fanet_lite.ipynb   Huấn luyện trên 2 GPU (DDP) và đánh giá
-│   └── 03_doi_chung_du_lieu_goc.ipynb   Huấn luyện cùng cấu hình trên dữ liệu gốc
+│   ├── 01_preprocessing.ipynb           Phân tích dữ liệu, sửa nhãn, tiền xử lý, tăng cường ×32
+│   ├── 02_train_fanet_lite.ipynb        Huấn luyện trên 2 GPU (DDP) và đánh giá
+│   └── 03_train_raw_baseline.ipynb      Huấn luyện cùng cấu hình trên dữ liệu gốc
 ├── src/
 │   ├── fanet_lite_model.py              Định nghĩa FANet-Lite
 │   ├── train_ddp.py                     Script huấn luyện (notebook 02 gọi qua torchrun)
@@ -77,7 +77,7 @@ fanet-lite-dsb2018/
 │   └── fanet_lite_raw/                  Chỉ số, lịch sử huấn luyện và hình của mô hình đối chứng
 ├── docs/                                Hình dùng trong README
 └── report/
-    └── bao_cao.pdf                      Báo cáo đồ án
+    └── report.pdf                       Báo cáo đồ án
 ```
 
 ## Chạy thử
