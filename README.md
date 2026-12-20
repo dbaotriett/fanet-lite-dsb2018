@@ -1,7 +1,7 @@
 # FANet-Lite: Phân đoạn nhân tế bào trên DSB 2018
 
 Đồ án môn Thị giác máy tính (MAT3562), Trường Đại học Khoa học Tự nhiên – ĐHQG Hà Nội.
-Nhóm 23. Sinh viên: Đinh Bảo Triết (23000164). Giảng viên hướng dẫn: Hà Mạnh Toàn.
+Nhóm 22. Sinh viên: Đinh Bảo Triết (23000164). Giảng viên hướng dẫn: Hà Mạnh Toàn.
 Báo cáo đầy đủ: [`report/report.pdf`](report/report.pdf).
 
 Đồ án gồm hai phần:
