@@ -8,10 +8,10 @@ import cv2
 import numpy as np
 import torch
 
-GOC = os.path.dirname(os.path.abspath(__file__))
+GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(GOC, "data")
-CKPT = os.path.join(GOC, "checkpoints", "fanet_lite_prep.pth")
-sys.path.insert(0, os.path.join(GOC, "src"))
+CKPT = os.path.join(GOC, "results", "checkpoints", "fanet_lite_prep.pth")
+sys.path.insert(0, os.path.join(GOC, "code"))
 from fanet_lite_model import FANetLite, Runner
 
 SIZE = 256

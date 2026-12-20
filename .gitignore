@@ -1,5 +1,25 @@
+# Cau hinh may ca nhan
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .vscode/
 .idea/
+desktop.ini
+
+# Ma nguon LaTeX va hinh: chi giu tren may
+docs/*.tex
+docs/figures/
+
+# Tep trung gian LaTeX
+*.aux
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.xdv
+*.synctex.gz

@@ -2,7 +2,7 @@
 
 Đồ án môn Thị giác máy tính (MAT3562), Trường Đại học Khoa học Tự nhiên – ĐHQG Hà Nội.
 Nhóm 22. Sinh viên: Đinh Bảo Triết (23000164). Giảng viên hướng dẫn: Hà Mạnh Toàn.
-Báo cáo đầy đủ: [`report/report.pdf`](report/report.pdf).
+Báo cáo: [docs/report.pdf](docs/report.pdf) · Slide: [docs/slides.pdf](docs/slides.pdf)
 
 Đồ án gồm hai phần:
 
@@ -58,35 +58,34 @@ Ví dụ dự đoán trên ảnh kiểm tra:
 fanet-lite-dsb2018/
 ├── README.md
 ├── requirements.txt
-├── demo.py                              Chạy mô hình trên CPU cho một ảnh
-├── notebooks/
-│   ├── 01_preprocessing.ipynb           Phân tích dữ liệu, sửa nhãn, tiền xử lý, tăng cường ×32
-│   ├── 02_train_fanet_lite.ipynb        Huấn luyện trên 2 GPU (DDP) và đánh giá
-│   └── 03_train_raw_baseline.ipynb      Huấn luyện cùng cấu hình trên dữ liệu gốc
-├── src/
+├── code/
+│   ├── demo.py                          Chạy mô hình trên CPU cho một ảnh
 │   ├── fanet_lite_model.py              Định nghĩa FANet-Lite
 │   ├── train_ddp.py                     Script huấn luyện (notebook 02 gọi qua torchrun)
-│   └── feedback_ablation.py             Thí nghiệm khởi tạo mask gợi ý
-├── checkpoints/
-│   ├── fanet_lite_prep.pth              Mô hình chính (huấn luyện trên dữ liệu đã tiền xử lý)
-│   └── fanet_lite_raw.pth               Mô hình đối chứng (huấn luyện trên dữ liệu gốc)
+│   ├── feedback_ablation.py             Thí nghiệm khởi tạo mask gợi ý
+│   └── notebooks/
+│       ├── 01_preprocessing.ipynb       Phân tích dữ liệu, sửa nhãn, tiền xử lý, tăng cường ×32
+│       ├── 02_train_fanet_lite.ipynb    Huấn luyện trên 2 GPU (DDP) và đánh giá
+│       └── 03_train_raw_baseline.ipynb  Huấn luyện cùng cấu hình trên dữ liệu gốc
 ├── data/                                134 ảnh kiểm tra: ảnh gốc, ảnh đã xử lý, nhãn, mask Otsu
-├── results/
-│   ├── preprocessing/                   Thống kê dữ liệu và hình các bước tiền xử lý
-│   ├── fanet_lite_prep/                 Chỉ số, lịch sử huấn luyện và hình của mô hình chính
-│   └── fanet_lite_raw/                  Chỉ số, lịch sử huấn luyện và hình của mô hình đối chứng
-├── docs/                                Hình dùng trong README
-└── report/
-    └── report.pdf                       Báo cáo đồ án
+├── docs/
+│   ├── report.pdf                       Báo cáo
+│   ├── slides.pdf                       Slide thuyết trình
+│   └── *.png                            Hình dùng trong README
+└── results/
+    ├── checkpoints/                     fanet_lite_prep.pth (mô hình chính), fanet_lite_raw.pth (đối chứng)
+    ├── preprocessing/                   Thống kê dữ liệu và hình các bước tiền xử lý
+    ├── fanet_lite_prep/                 Chỉ số, lịch sử huấn luyện và hình của mô hình chính
+    └── fanet_lite_raw/                  Chỉ số, lịch sử huấn luyện và hình của mô hình đối chứng
 ```
 
 ## Chạy thử
 
 ```bash
 pip install -r requirements.txt
-python demo.py --index 5            # ảnh kiểm tra số 5 (0–133)
-python demo.py --type brightfield   # huynhquang | nhuom | brightfield | daydac
-python demo.py --image anh.png      # ảnh bất kỳ
+python code/demo.py --index 5            # ảnh kiểm tra số 5 (0–133)
+python code/demo.py --type brightfield   # huynhquang | nhuom | brightfield | daydac
+python code/demo.py --image anh.png      # ảnh bất kỳ
 ```
 
 Để huấn luyện lại, chạy lần lượt notebook 01 (CPU) và 02 (2 GPU T4) trên Kaggle với dữ liệu cuộc thi `data-science-bowl-2018`.

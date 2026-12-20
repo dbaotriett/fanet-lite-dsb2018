@@ -1,10 +1,10 @@
 import os, sys, time, json
 import numpy as np, torch
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, os.path.join(GOC, "src"))
+sys.path.insert(0, os.path.join(GOC, "code"))
 from fanet_lite_model import FANetLite, Runner
 D = os.path.join(GOC, "data")
-R = os.path.join(GOC, "checkpoints")
+R = os.path.join(GOC, "results", "checkpoints")
 torch.set_num_threads(8)
 X = torch.from_numpy(np.load(f"{D}/test_prep.npy")).float().div(255).unsqueeze(1).expand(-1, 3, -1, -1).contiguous()
 G = torch.from_numpy(np.load(f"{D}/test_gt.npy") > 127)
